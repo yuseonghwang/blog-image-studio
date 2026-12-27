@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>블로그 이미지·썸네일 스튜디오 | WebP 일괄 변환·썸네일 배치 생성 무료</title>
+<meta name="description" content="블로그에 올리기 전 이미지를 한 번에 정리하세요. WebP·JPG 일괄 변환·압축, 가로폭 제한, SEO 파일명, 1200×630·1080×1080·800×600 썸네일 배치 생성, ZIP 일괄 다운로드까지 무료. 파일은 서버로 보내지 않고 브라우저에서만 처리합니다.">
+<meta name="keywords" content="블로그 이미지 최적화, WebP 변환, JPG 압축, 이미지 용량 줄이기, 티스토리 썸네일, OG 이미지 만들기, 블로그 썸네일 배치 생성, SEO 파일명, 이미지 ZIP 다운로드, 무료 웹툴">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#4f46e5">
+<link rel="canonical" href="https://yuseonghwang.github.io/blog-image-studio/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="블로그 이미지·썸네일 스튜디오">
+<meta property="og:url" content="https://yuseonghwang.github.io/blog-image-studio/">
+<meta property="og:title" content="블로그 이미지·썸네일 스튜디오 | WebP 일괄 변환·썸네일 배치 생성 무료">
+<meta property="og:description" content="WebP·JPG 일괄 변환·압축과 티스토리·OG 썸네일 배치 생성을 무료로. 파일은 서버로 전송되지 않고 내 브라우저에서만 처리됩니다.">
+<meta property="og:image" content="https://yuseonghwang.github.io/blog-image-studio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="블로그 이미지·썸네일 스튜디오 — WebP 일괄 변환과 썸네일 배치 생성">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="블로그 이미지·썸네일 스튜디오">
+<meta name="twitter:description" content="블로그 이미지 WebP 일괄 변환·압축 + 썸네일 배치 생성. 서버 전송 없이 브라우저에서만 처리.">
+<meta name="twitter:image" content="https://yuseonghwang.github.io/blog-image-studio/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234f46e5'/%3E%3Cstop offset='1' stop-color='%239333ea'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Crect x='6' y='8' width='20' height='16' rx='3' fill='none' stroke='%23fff' stroke-width='2'/%3E%3Ccircle cx='12' cy='13.5' r='1.8' fill='%23fff'/%3E%3Cpath d='M7.5 22l5.5-5.5 3.5 3.5 3-2.5 5 4.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "블로그 이미지·썸네일 스튜디오",
+  "alternateName": "Blog Image Studio",
+  "url": "https://yuseonghwang.github.io/blog-image-studio/",
+  "image": "https://yuseonghwang.github.io/blog-image-studio/og-image.png",
+  "description": "블로그 업로드 전 이미지를 WebP·JPG로 일괄 변환·압축하고, 티스토리·OG·정사각·목록형 썸네일을 배치로 생성하는 무료 웹 도구. 모든 처리는 브라우저 안에서만 이루어집니다.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "웹 브라우저 (크롬, 엣지, 사파리, 삼성 인터넷)",
+  "browserRequirements": "JavaScript와 Canvas를 지원하는 최신 브라우저",
+  "inLanguage": "ko",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "featureList": [
+    "PNG·JPG·WebP 이미지 여러 장 일괄 변환·압축",
+    "WebP·JPG 출력과 최대 가로폭 리사이즈",
+    "EXIF 메타데이터 자동 제거",
+    "투명 PNG를 JPG로 바꿀 때 배경색 합성",
+    "SEO 파일명 일괄 접두사·번호 매기기",
+    "1200×630·1080×1080·800×600 썸네일 배치 생성",
+    "긴 제목 자동 줄바꿈·글자 크기 자동 축소·말줄임",
+    "개별 다운로드와 전체 ZIP 다운로드",
+    "서버 전송 없는 100% 브라우저 내 처리"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="24" height="24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="20" rx="4"/><circle cx="11.5" cy="12.5" r="2" fill="#fff" stroke="none"/><path d="M5.5 23l7-7 4.5 4.5 3.5-3 6 5.5"/></svg>
+      </span>
+      <div class="brand-text">
+        <span class="brand-name">블로그 이미지·썸네일 스튜디오</span>
+        <span class="brand-sub">Blog Image Studio</span>
+      </div>
+    </div>
+    <div class="header-chips" aria-label="주요 특징">
+      <span class="chip">🔒 서버 전송 0</span>
+      <span class="chip">무료 · 무제한</span>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="heroTitle">
+    <p class="eyebrow">블로그 업로드 전 이미지 정리, 이 한 페이지에서 끝</p>
+    <h1 id="heroTitle">이미지 최적화부터 <span>썸네일 배치 생성</span>까지</h1>
+    <p class="hero-desc">WebP·JPG 일괄 변환, 가로폭 제한, SEO 파일명, 티스토리·OG 썸네일까지 — 파일은 서버로 보내지 않고 <strong>내 브라우저에서만</strong> 처리해요.</p>
+    <ul class="hero-chips" aria-label="기능 요약">
+      <li>🖼️ 이미지 일괄 변환·압축</li>
+      <li>📐 1200×630 · 1080×1080 · 800×600</li>
+      <li>🗂️ ZIP 일괄 다운로드</li>
+      <li>🚫 회원가입 없음</li>
+    </ul>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="도구 선택">
+    <button id="tabOptimizer" class="tab is-active" type="button" role="tab" aria-selected="true" aria-controls="panelOptimizer" data-tab="optimizer">
+      <span class="tab-icon" aria-hidden="true">🖼️</span>
+      <span class="tab-text"><strong>이미지 최적화</strong><small>WebP·JPG 일괄 변환·압축</small></span>
+    </button>
+    <button id="tabThumbnail" class="tab" type="button" role="tab" aria-selected="false" aria-controls="panelThumbnail" data-tab="thumbnail" tabindex="-1">
+      <span class="tab-icon" aria-hidden="true">🎨</span>
+      <span class="tab-text"><strong>썸네일 배치 생성</strong><small>OG·정사각·목록형</small></span>
+    </button>
+  </div>
+
+  <!-- ===================== 탭 1: 이미지 최적화 ===================== -->
+  <section id="panelOptimizer" class="panel" role="tabpanel" aria-labelledby="tabOptimizer">
+    <div class="card drop-card">
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="이미지 파일 고르기. 여기로 파일을 끌어다 놓을 수도 있어요.">
+        <div class="drop-icon" aria-hidden="true">＋</div>
+        <p class="drop-title">이미지를 끌어다 놓거나 <u>눌러서 고르기</u></p>
+        <p class="drop-sub">PNG · JPG · JPEG · WebP · 여러 장 한 번에 · 휴대폰 사진도 OK</p>
+        <input id="fileInput" type="file" accept=".png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp" multiple hidden>
+      </div>
+      <div class="drop-actions">
+        <button id="sampleBtn" type="button" class="btn btn-soft">✨ 샘플 이미지로 바로 테스트</button>
+        <button id="clearBtn" type="button" class="btn btn-ghost" disabled>결과 비우기</button>
+      </div>
+      <p id="optNotice" class="notice" role="status" hidden></p>
+    </div>
+
+    <div class="card settings-card">
+      <h2 class="card-title">변환 설정</h2>
+      <div class="settings-grid">
+        <div class="field">
+          <label for="maxWidth">최대 가로폭 (px)</label>
+          <input id="maxWidth" type="number" inputmode="numeric" min="64" max="8000" step="10" value="1200">
+          <p class="hint">원본이 이보다 크면 비율을 지켜 줄여요. 작은 이미지는 키우지 않아요. 비우면 원본 크기 그대로예요.</p>
+        </div>
+        <div class="field field-range">
+          <label for="quality">품질 <output id="qualityOut" for="quality">80%</output></label>
+          <input id="quality" type="range" min="10" max="100" step="1" value="80">
+          <p class="hint">JPG·WebP에 적용돼요. 보통 70~85%면 눈으로 구분하기 어려워요.</p>
+        </div>
+        <div class="field">
+          <span class="label" id="formatLabel">출력 포맷</span>
+          <div class="segmented" role="group" aria-labelledby="formatLabel">
+            <button type="button" class="seg is-active" data-format="webp" aria-pressed="true">WebP</button>
+            <button type="button" class="seg" data-format="jpg" aria-pressed="false">JPG</button>
+            <button type="button" class="seg" data-format="original" aria-pressed="false">원본 유지</button>
+          </div>
+          <p class="hint">원본 유지: PNG는 PNG, JPG는 JPG, WebP는 WebP 그대로 저장해요.</p>
+        </div>
+        <div class="field">
+          <label for="bgColor">JPG 배경색</label>
+          <div class="color-row">
+            <input id="bgColor" type="color" value="#ffffff" aria-describedby="bgColorHint">
+            <code id="bgColorHex">#FFFFFF</code>
+            <span id="bgColorHint" class="hint-inline">투명 PNG를 JPG로 바꿀 때 검정 대신 이 색을 채워요.</span>
+          </div>
+        </div>
+        <div class="field field-wide">
+          <label for="prefix">SEO 파일명 접두사 <span class="optional">선택</span></label>
+          <input id="prefix" type="text" placeholder="예: blog-tip" maxlength="60" autocomplete="off" spellcheck="false">
+          <p class="hint">비워 두면 <code>원본명_opt.webp</code>, 입력하면 <code>접두사-01.webp</code>처럼 번호를 붙여요. (예: tistory-image → tistory-image-01.webp)</p>
+        </div>
+      </div>
+      <div class="settings-actions">
+        <button id="convertBtn" type="button" class="btn btn-primary">변환하기</button>
+        <span id="optStatus" class="status" role="status" aria-live="polite">이미지를 추가하면 자동으로 변환돼요.</span>
+      </div>
+    </div>
+
+    <div class="card result-card">
+      <div class="result-head">
+        <div class="result-title-box">
+          <h2 class="card-title">변환 결과</h2>
+          <p id="optSummary" class="summary">아직 변환한 이미지가 없어요.</p>
+        </div>
+        <div class="result-actions">
+          <button id="zipBtn" type="button" class="btn btn-primary" disabled>⬇️ 전체 ZIP 다운로드</button>
+        </div>
+      </div>
+      <div id="emptyState" class="empty">
+        <div class="empty-icon" aria-hidden="true">🖼️</div>
+        <p>이미지를 추가하면 <strong>원본 vs 변환 용량 · 절감률</strong> 비교표가 여기에 나타나요.</p>
+      </div>
+      <div id="tableWrap" class="table-wrap" hidden>
+        <table class="result-table" aria-label="이미지 변환 결과 비교표">
+          <thead>
+            <tr>
+              <th scope="col">미리보기</th>
+              <th scope="col">파일명 (원본 → 변환)</th>
+              <th scope="col">해상도</th>
+              <th scope="col">원본 용량</th>
+              <th scope="col">변환 용량</th>
+              <th scope="col">절감률</th>
+              <th scope="col"><span class="sr-only">다운로드</span></th>
+            </tr>
+          </thead>
+          <tbody id="resultBody"></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="footnote">🔒 모든 변환은 이 기기의 브라우저 안에서만 실행돼요. 파일이 서버로 전송되지 않아요.</p>
+  </section>
+
+  <!-- ===================== 탭 2: 썸네일 배치 생성 ===================== -->
+  <section id="panelThumbnail" class="panel" role="tabpanel" aria-labelledby="tabThumbnail" hidden>
+    <div class="card thumb-settings">
+      <h2 class="card-title">1. 규격 선택</h2>
+      <div class="preset-grid" role="group" aria-label="썸네일 규격">
+        <button type="button" class="preset is-active" data-preset="og" aria-pressed="true">
+          <span class="preset-size">1200×630</span><span class="preset-name">티스토리·OG</span>
+        </button>
+        <button type="button" class="preset" data-preset="square" aria-pressed="false">
+          <span class="preset-size">1080×1080</span><span class="preset-name">정사각</span>
+        </button>
+        <button type="button" class="preset" data-preset="list" aria-pressed="false">
+          <span class="preset-size">800×600</span><span class="preset-name">목록형</span>
+        </button>
+      </div>
+
+      <h2 class="card-title">2. 배경 테마</h2>
+      <div id="bgPresets" class="bg-grid" role="group" aria-label="배경 테마"></div>
+
+      <div class="thumb-input-head">
+        <label class="card-title" for="thumbInput">3. 제목 입력</label>
+        <button id="thumbExampleBtn" type="button" class="link-btn">예시로 되돌리기</button>
+      </div>
+      <textarea id="thumbInput" rows="3" spellcheck="false" placeholder="제목 | 카테고리 | 포인트 문구"></textarea>
+      <p class="hint">한 줄이 썸네일 1장이에요. <code>제목 | 카테고리 | 포인트 문구</code> 형식으로 여러 줄을 넣으면 한 번에 여러 장이 만들어져요. (카테고리·포인트 문구는 비워도 돼요)</p>
+      <div class="settings-actions">
+        <span id="thumbStatus" class="status" role="status" aria-live="polite"></span>
+        <button id="thumbZipBtn" type="button" class="btn btn-primary" disabled>⬇️ 썸네일 전체 ZIP 다운로드</button>
+      </div>
+    </div>
+
+    <div class="card thumb-results">
+      <div class="result-head">
+        <div class="result-title-box">
+          <h2 class="card-title">실시간 미리보기</h2>
+          <p id="thumbSummary" class="summary"></p>
+        </div>
+      </div>
+      <div id="thumbEmpty" class="empty">
+        <div class="empty-icon" aria-hidden="true">🎨</div>
+        <p>제목을 한 줄 입력하면 썸네일이 <strong>바로</strong> 만들어져요.</p>
+      </div>
+      <div id="thumbList" class="thumb-list"></div>
+    </div>
+    <p class="footnote">🔒 기기에 설치된 글꼴만 사용하고, 외부 서버·폰트를 불러오지 않아요.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>블로그 이미지·썸네일 스튜디오</strong> · Blog Image Studio</p>
+    <p class="footer-sub">100% 브라우저 내 처리 · 서버 전송 없음 · 무료</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js" defer></script>
+</body>
+</html>
